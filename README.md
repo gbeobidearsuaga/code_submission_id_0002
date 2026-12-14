@@ -13,4 +13,6 @@ Data processing with CDO (scripts in 0_cdo_files).
 
     Files are merged over the time dimension and linearly regridded to 1° spatial resolution.
 
-Scripts for the analysis and figures (1_analysis_and_figures)
+Scripts for the main analysis and figures (1_main_analysis_and_figures)
+
+Scripts for the supplementary analysis and figures (2_supplementary_analysis_and_figures)
